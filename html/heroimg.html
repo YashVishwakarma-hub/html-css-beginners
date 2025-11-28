@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero image</title>
+    <style>
+        body, html{
+            height: 100%;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .hero-image {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/img/coding.jpg");
+            height: 50%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        .hero-text {
+            text-align: center;
+            color: white;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            
+        }
+        .hero-text button {
+            display: inline-block;
+            border: none;
+            outline: 0;
+            padding: 16px 25px;
+            cursor: pointer;
+            text-align: center;
+            margin: 10px;
+            
+        }
+        .hero-text button:hover {
+            background-color: #555;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-image">
+        <div class="hero-text">
+            <h1 style="font-size: 50px">I am Programmer</h1>
+            <p>And I love coding.</p>
+            <button>Hire me</button>
+        </div>
+    </div>
+</body>
+</html>

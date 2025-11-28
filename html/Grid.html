@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css grid template</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-rows: auto 200px minmax(200px 500px);
+            grid-template-columns:400px 200px;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="grid-item" style="background-color:chocolate">Yash</div>
+        <div class="grid-item" style="background-color:blueviolet">Rishabh</div>
+        <div class="grid-item"style="background-color:coral">Shanti</div>
+        <div class="grid-item" style="background-color: cadetblue">Binod</div>
+    </div>
+</body>
+</html>
