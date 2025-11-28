@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+.container{
+    height: 900px;
+    width: 400px;
+    background-image: linear-gradient(darkgrey, red);
+    top: 50%;
+    left: 50%;
+    position: abosolute;
+    transform: translate(-50%, -50%);
+    border-bottom-right-radius: 150px;
+    border-top-left-radius: 180px;
+}
+.main-content {
+    height: 235px;
+    border-bottom-left-radius:90px ;
+    border-top-right-radius: 80px;
+    background-color: mediumorchid;
+    border-top: chartreuse;
+}
+.text{
+    text-align: center;
+    text-decoration: darkorange;
+    font-size: 300px;
+    color: azure;
+}
+.course{
+    font-size: 300%;
+    font-weight: bolder;
+    color: chartreuse;
+}
+.center-content {
+    height: 200%;
+    color: cornflowerblue;
+    margin: -70px 30px 20px;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 0.5px;
+    border-radius: 25px;
+    background-image: linear-gradient(darkorange, green, white);
+}
+.center-content-h1{
+    padding-bottom: 30px;
+    padding-right: 30px;
+    font-weight: normal;
+}

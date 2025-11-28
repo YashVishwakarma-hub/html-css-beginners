@@ -1,0 +1,16 @@
+.clock {
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  span {
+    display: inline-block;
+    min-width: 2rem;
+    text-align: center;
+  }
+  

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Foodie</title>
+    <style>
+      /* CSS */
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+      }
+      header {
+        background-color: #f1c40f;
+        padding: 30px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 40px;
+        color: white;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .menu-item {
+        background-color: white;
+        border: 1px solid lightgray;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        float: left;
+        width: calc(33.33% - 20px);
+        margin: 10px;
+        text-align: center;
+        padding: 20px;
+      }
+      .menu-item h3 {
+        font-size: 24px;
+        margin-top: 0;
+      }
+      .menu-item p {
+        font-size: 14px;
+        color: gray;
+      }
+      .clearfix::after {
+        content: "";
+        clear: both;
+        display: table;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+        const menu = [  {name: "Pizza", price: 12.99},  {name: "Pasta", price: 9.99},  {name: "Salad", price: 7.99},  {name: "Burgers", price: 11.99},  {name: "Steak", price: 19.99}];
+
+function displayMenu() {
+  let menuList = "";
+  for (let i = 0; i < menu.length; i++) {
+    menuList += `<li>${menu[i].name} - $${menu[i].price}</li>`;
+  }
+  document.getElementById("menu").innerHTML = menuList;
+}
+
+displayMenu();
+
+    </script>
+    <header>
+      <h1>Foodie</h1>
+    </header>
+    <div class="container">
+      <div class="menu-item">
+        <h3>Pizza</h3>
+        <p>A delicious Italian dish made with a crispy crust and topped with tomato sauce and cheese.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Burger</h3>
+        <p>A classic American dish made with a juicy patty and served on a toasted bun.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Sushi</h3>
+        <p>A traditional Japanese dish made with vinegared rice and various ingredients such as raw fish, vegetables, and eggs.</p>
+      </div>
+      <div class="clearfix"></div>
+    </div>
+  </body>
+</html>
+
